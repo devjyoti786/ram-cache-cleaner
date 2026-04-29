@@ -1,5 +1,9 @@
 # Ram Cache Cleaner
 
+<p align="center">
+  <img src="icon/icon-256.png" width="180" alt="Ram Cache Cleaner icon"/>
+</p>
+
 > A liquid-glass desktop utility that frees inactive page cache, slab, and dentry buffers — **without sudo**, **without disturbing running apps**, and **without a single ugly dialog**.
 
 ![status](https://img.shields.io/badge/status-prototype-c4a8ff?style=flat-square)
@@ -311,6 +315,9 @@ Or just open `Ram Cache Cleaner.html` directly in a Chromium-based browser. (Fir
 
 ## Roadmap
 
+- [x] **Launch at login** — autostart via XDG `.desktop` (Linux), `LaunchAgent` (macOS), or `HKCU\...\Run` (Windows)
+- [x] **Run in background** — headless daemon keeps monitoring when no window is open
+- [x] **Close to tray** — closing the window hides it; the daemon stays alive
 - [ ] Wire up to a real shell command (`echo 3 > /proc/sys/vm/drop_caches` via a helper service or polkit rule, no interactive sudo)
 - [ ] Sparkline graph for RAM % over the last hour on Dashboard
 - [ ] Calendar heatmap of cleans on Scheduler

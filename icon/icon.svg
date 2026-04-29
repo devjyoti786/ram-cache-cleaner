@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    
+    <clipPath id="squircle">
+      <path d="M512,16&#xA;        C 824,16 1008,200 1008,512&#xA;        C 1008,824 824,1008 512,1008&#xA;        C 200,1008 16,824 16,512&#xA;        C 16,200 200,16 512,16 Z"></path>
+    </clipPath>
+
+    
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2a0a4a"></stop>
+      <stop offset="50%" stop-color="#1a0a3a"></stop>
+      <stop offset="100%" stop-color="#0a0420"></stop>
+    </linearGradient>
+
+    
+    <radialGradient id="orbA" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff3d8b" stop-opacity="0.95"></stop>
+      <stop offset="100%" stop-color="#ff3d8b" stop-opacity="0"></stop>
+    </radialGradient>
+    <radialGradient id="orbB" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3dd6ff" stop-opacity="0.9"></stop>
+      <stop offset="100%" stop-color="#3dd6ff" stop-opacity="0"></stop>
+    </radialGradient>
+    <radialGradient id="orbC" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#b03dff" stop-opacity="0.85"></stop>
+      <stop offset="100%" stop-color="#b03dff" stop-opacity="0"></stop>
+    </radialGradient>
+
+    
+    <linearGradient id="glassFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.32"></stop>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.10"></stop>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.18"></stop>
+    </linearGradient>
+
+    
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"></stop>
+      <stop offset="35%" stop-color="#ffffff" stop-opacity="0"></stop>
+    </linearGradient>
+
+    
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c4a8ff"></stop>
+      <stop offset="100%" stop-color="#6ee7ff"></stop>
+    </linearGradient>
+
+    
+    <filter id="chipShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14"></feGaussianBlur>
+      <feOffset dx="0" dy="18"></feOffset>
+      <feComponentTransfer><feFuncA type="linear" slope="0.45"></feFuncA></feComponentTransfer>
+      <feMerge><feMergeNode></feMergeNode><feMergeNode in="SourceGraphic"></feMergeNode></feMerge>
+    </filter>
+  </defs>
+
+  
+  <g clip-path="url(#squircle)">
+    <rect width="1024" height="1024" fill="url(#bg)"></rect>
+
+    
+    <circle cx="200" cy="220" r="380" fill="url(#orbA)"></circle>
+    <circle cx="860" cy="780" r="430" fill="url(#orbB)"></circle>
+    <circle cx="780" cy="240" r="320" fill="url(#orbC)"></circle>
+
+    
+    <rect width="1024" height="1024" fill="#ffffff" opacity="0.02"></rect>
+
+    
+    <rect width="1024" height="1024" fill="url(#sheen)"></rect>
+
+    
+    <g filter="url(#chipShadow)">
+      
+      <rect x="180" y="340" width="664" height="344" rx="64" ry="64" fill="url(#glassFill)" stroke="#ffffff" stroke-opacity="0.45" stroke-width="3"></rect>
+
+      
+      <rect x="180" y="340" width="664" height="120" rx="64" ry="64" fill="#ffffff" opacity="0.15"></rect>
+
+      
+      <g fill="#ffffff" opacity="0.25">
+        <rect x="240" y="320" width="22" height="28" rx="4"></rect>
+        <rect x="290" y="320" width="22" height="28" rx="4"></rect>
+        <rect x="340" y="320" width="22" height="28" rx="4"></rect>
+        <rect x="430" y="320" width="22" height="28" rx="4"></rect>
+        <rect x="480" y="320" width="22" height="28" rx="4"></rect>
+        <rect x="530" y="320" width="22" height="28" rx="4"></rect>
+        <rect x="620" y="320" width="22" height="28" rx="4"></rect>
+        <rect x="670" y="320" width="22" height="28" rx="4"></rect>
+        <rect x="720" y="320" width="22" height="28" rx="4"></rect>
+        <rect x="770" y="320" width="22" height="28" rx="4"></rect>
+      </g>
+
+      
+      <g fill="#ffffff" opacity="0.22">
+        <rect x="240" y="676" width="22" height="28" rx="4"></rect>
+        <rect x="290" y="676" width="22" height="28" rx="4"></rect>
+        <rect x="340" y="676" width="22" height="28" rx="4"></rect>
+        <rect x="430" y="676" width="22" height="28" rx="4"></rect>
+        <rect x="480" y="676" width="22" height="28" rx="4"></rect>
+        <rect x="530" y="676" width="22" height="28" rx="4"></rect>
+        <rect x="620" y="676" width="22" height="28" rx="4"></rect>
+        <rect x="670" y="676" width="22" height="28" rx="4"></rect>
+        <rect x="720" y="676" width="22" height="28" rx="4"></rect>
+        <rect x="770" y="676" width="22" height="28" rx="4"></rect>
+      </g>
+
+      
+      <text x="512" y="585" font-family="-apple-system, SF Pro Display, Inter, system-ui, sans-serif" font-size="280" font-weight="800" text-anchor="middle" fill="#ffffff" fill-opacity="0.96" letter-spacing="-8">R</text>
+
+      
+      <rect x="368" y="618" width="288" height="10" rx="5" fill="url(#accentBar)"></rect>
+
+      
+      <g>
+        <circle cx="412" cy="408" r="9" fill="#6effc4"></circle>
+        <circle cx="450" cy="408" r="9" fill="#6effc4" opacity="0.55"></circle>
+        <circle cx="488" cy="408" r="9" fill="#6effc4" opacity="0.25"></circle>
+      </g>
+    </g>
+  </g>
+
+  
+  <path d="M512,16 C 824,16 1008,200 1008,512 C 1008,824 824,1008 512,1008 C 200,1008 16,824 16,512 C 16,200 200,16 512,16 Z" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="2"></path>
+</svg>

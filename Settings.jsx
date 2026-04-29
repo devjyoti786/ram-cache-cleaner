@@ -1,5 +1,8 @@
 /* Settings view */
 const Settings = ({ theme, setTheme, threshold, setThreshold }) => {
+  const [autostart, setAutostart] = React.useState(true);
+  const [runBackground, setRunBackground] = React.useState(true);
+  const [closeToTray, setCloseToTray] = React.useState(true);
   const [startMin, setStartMin] = React.useState(true);
   const [notifs, setNotifs] = React.useState(true);
   const [sound, setSound] = React.useState(false);
@@ -16,14 +19,39 @@ const Settings = ({ theme, setTheme, threshold, setThreshold }) => {
 
       <div className="settings-stack">
         <div className="settings-group glass">
-          <h3>General</h3>
+          <h3>Startup &amp; Background</h3>
           <div className="setting-row">
             <div className="label">
-              <span className="t">Start minimized to tray</span>
-              <span className="h">Launch quietly when you log in.</span>
+              <span className="t">Launch at login</span>
+              <span className="h">Auto-start Ram Cache Cleaner when you sign in.</span>
+            </div>
+            <div className="control"><Switch on={autostart} onChange={setAutostart}/></div>
+          </div>
+          <div className="setting-row">
+            <div className="label">
+              <span className="t">Run in background</span>
+              <span className="h">Keep monitoring memory even when no window is open.</span>
+            </div>
+            <div className="control"><Switch on={runBackground} onChange={setRunBackground}/></div>
+          </div>
+          <div className="setting-row">
+            <div className="label">
+              <span className="t">Close to tray instead of quitting</span>
+              <span className="h">The X button hides the window but keeps the daemon alive.</span>
+            </div>
+            <div className="control"><Switch on={closeToTray} onChange={setCloseToTray}/></div>
+          </div>
+          <div className="setting-row">
+            <div className="label">
+              <span className="t">Start minimized</span>
+              <span className="h">Boot straight to the tray — no flash of window.</span>
             </div>
             <div className="control"><Switch on={startMin} onChange={setStartMin}/></div>
           </div>
+        </div>
+
+        <div className="settings-group glass">
+          <h3>Notifications</h3>
           <div className="setting-row">
             <div className="label">
               <span className="t">Show notifications after clean</span>

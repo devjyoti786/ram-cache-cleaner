@@ -55,7 +55,7 @@ const Sidebar = ({ active, onChange }) => (
     <div className="sidebar-spacer"/>
     <div className="sidebar-foot">
       <span className="pulse"/>
-      <span>Monitoring memory · idle</span>
+      <span>Background daemon · running</span>
     </div>
   </div>
 );
